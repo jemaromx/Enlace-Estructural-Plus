@@ -19,7 +19,7 @@ El instalador está en la sección **Releases** de este repositorio:
 SHA-256 de `Struct-Link-Plus_v1.0.0_Setup.exe`:
 
 ```
-855c3f38138e2606a1ae963b439980d4807b1f687ebc197b2d8c61de59c37c30
+5f5009d80c56b4e6e160f810f11cdf4c3a86097701aa2ce9c17ae0280ed0bd8c
 ```
 
 En PowerShell: `Get-FileHash .\Struct-Link-Plus_v1.0.0_Setup.exe -Algorithm SHA256`
